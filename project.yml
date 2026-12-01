@@ -1,0 +1,22 @@
+name: MajedSport
+options:
+  bundleIdPrefix: com.majed
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  MajedSport:
+    type: application
+    platform: iOS
+    sources:
+      - path: .
+        excludes:
+          - Info.plist
+    info:
+      path: Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.majed.sport
+        PRODUCT_NAME: MajedSport
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        CODE_SIGNING_ALLOWED: "NO"
